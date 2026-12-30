@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="कक्षा ६ देखि १० सम्मका लागि नेपाली विषय सिकाइ पोर्टल।">
+  <title>नेपाली विषय सिकाइ पोर्टल — रमेश लामिछाने</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">शिक्षण तथा सिकाइ स्रोत</div>
+      <h1>नेपाली विषय सिकाइ पोर्टल</h1>
+      <p class="teacher">शिक्षक : रमेश लामिछाने</p>
+      <p class="school">श्री कुसुमाकर माध्यमिक विद्यालय, मध्यनेपाल न.पा.-०७, करापुटार, लमजुङ</p>
+      <a class="admin-link" href="admin.html">शिक्षक Admin Login ↗</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <div>
+        <h2>आफ्नो कक्षा छान्नुहोस्</h2>
+        <p>पाठ, अभ्यास तथा अतिरिक्त सिकाइ सामग्री यहाँबाट प्राप्त गर्नुहोस्।</p>
+      </div>
+      <div class="stats"><strong id="lesson-count">—</strong><span>उपलब्ध पाठ</span></div>
+    </section>
+
+    <nav id="class-tabs" class="class-tabs" aria-label="कक्षा छनोट"></nav>
+
+    <section class="toolbar">
+      <label class="search-wrap">
+        <span class="sr-only">पाठ खोज्नुहोस्</span>
+        <input id="search" type="search" placeholder="पाठको नाम, विधा वा पाठ नम्बर खोज्नुहोस्…">
+      </label>
+      <select id="status-filter" aria-label="अवस्था छान्नुहोस्">
+        <option value="all">सबै पाठ</option>
+        <option value="तयार">तयार</option>
+        <option value="बाँकी">बाँकी</option>
+      </select>
+    </section>
+
+    <div id="notice" class="notice">सिकाइ सामग्री लोड हुँदैछ…</div>
+    <section id="lesson-list" class="lesson-list" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>नेपाली विषय सिकाइ पोर्टल · शिक्षक : रमेश लामिछाने</p>
+    <p>श्री कुसुमाकर माध्यमिक विद्यालय, करापुटार, लमजुङ</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
